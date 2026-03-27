@@ -1,0 +1,1 @@
+AutoPunch automates bow boosting. One keypress instantly selects your bow, fires a perfect 4-tick boost at the optimal angle, and seamlessly reverts your item and camera view. Configure the keybind (default G) in Minecraft Controls!
